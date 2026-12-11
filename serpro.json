@@ -1,0 +1,10 @@
+{
+ "versao": "4.6.1",
+ "links": {
+  "win": "https://artefatos-assinador.serpro.gov.br/downloads/4.6.1/Assinador-Serpro-4.6.1-Windows-x86_64.exe",
+  "mac": "https://artefatos-assinador.serpro.gov.br/downloads/4.6.1/Assinador-Serpro-4.6.1-macOS-x86_64.zip",
+  "macm": "https://artefatos-assinador.serpro.gov.br/downloads/4.6.0/Assinador-Serpro-4.6.0-macOS-arm64.pkg",
+  "linux": "https://artefatos-assinador.serpro.gov.br/downloads/4.6.1/Assinador-Serpro-4.6.1-Linux-x86_64.bin"
+ },
+ "conferidoEm": "2026-12-05"
+}
