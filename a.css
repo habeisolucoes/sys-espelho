@@ -1,0 +1,11 @@
+h1:focus{outline:none}.nota textarea{margin-top:10px}main{max-width:860px;border-top-color:#5E1680}button{background:#5E1680}.emp{color:#55505f;font-size:14px;margin:0 0 2px}h2{font-size:18px;margin:28px 0 10px}.res{margin:0 0 6px;color:#55505f;font-size:15px}
+.sec{background:#fff;color:#5E1680;border:1px solid #b9a3c9}.acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.acoes button,.acoes a{width:auto;padding:12px 20px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none}
+.cod{max-width:360px}.cod input{font-size:24px!important;letter-spacing:6px;text-transform:uppercase;text-align:center}
+.doc{border:1px solid #e3e1e8;border-radius:8px;background:#ececf0;padding:12px;max-height:72vh;overflow:auto}.doc canvas{display:block;width:100%;height:auto;margin:0 auto 12px;background:#fff;border:1px solid #d6d3dd}.doc p{margin:8px 0}
+.nota{background:#fff6e0;border:1px solid #f3d79a;color:#6b4700;border-radius:8px;padding:10px 14px;font-size:14.5px;margin:14px 0}.boa{background:#e8f5ec;border-color:#a9d5b7;color:#1b5e33}.ruim{background:#fdecea;border-color:#f0b5af;color:#8c1d18}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.modo{display:flex;gap:8px;margin-bottom:8px}.modo button{width:auto;padding:8px 14px;font-size:14px}.modo [aria-pressed=false]{background:#fff;color:#5E1680;border:1px solid #b9a3c9}
+.pad{border:1px solid #b9b5c3;border-radius:8px;background:#fff;position:relative}.pad canvas{display:block;width:100%;aspect-ratio:1000/360;touch-action:none;cursor:crosshair}.pad.ruimB{border-color:#b3261e}.limpa{width:auto;padding:6px 12px;font-size:13.5px;font-weight:400;margin-top:6px}
+.escrita{font:italic 34px Georgia,"Times New Roman",serif;padding:22px 16px;min-height:88px;overflow-wrap:anywhere}
+.quem{list-style:none;margin:0;padding:0}.quem li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid #efecf3;font-size:15px}.quem small{display:block;color:#55505f}.quem span:last-child{white-space:nowrap;color:#55505f}.quem .ok{color:#1f6b36!important;font-weight:600}
+.hash{font:13px/1.5 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+@media(max-width:600px){.g2{grid-template-columns:1fr}.acoes button,.acoes a{width:100%;text-align:center}.doc{padding:6px;max-height:64vh}}

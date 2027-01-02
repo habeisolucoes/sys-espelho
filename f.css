@@ -1,0 +1,17 @@
+*{box-sizing:border-box}body{margin:0;background:#f4f4f6;color:#1c1826;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:560px;margin:24px auto;background:#fff;border:1px solid #e3e1e8;border-top:4px solid var(--cor,#A625D6);border-radius:12px;padding:28px}
+body.dentro{background:transparent}body.dentro main{margin:0 auto}
+.logo{display:block;max-width:180px;max-height:64px;margin-bottom:16px}h1{font-size:24px;line-height:1.25;margin:0 0 6px}.intro{margin:0 0 20px;color:#55505f;white-space:pre-line}
+.c{margin-bottom:16px;border:0;padding:0;min-width:0}.c>label,.c>legend{display:block;font-weight:600;font-size:15px;margin-bottom:6px;padding:0}.ob{color:#b3261e}
+input:not([type=checkbox]),textarea,select{width:100%;font:inherit;padding:11px 12px;border:1px solid #b9b5c3;border-radius:8px;background:#fff;color:inherit}textarea{resize:vertical;min-height:96px}
+input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--cor,#A625D6);outline-offset:2px}
+.c>.op{display:flex;gap:10px;align-items:flex-start;padding:6px 0;margin:0;font-weight:400}.op input{width:18px;height:18px;margin:3px 0 0;flex:none}
+.erro{color:#b3261e;font-size:14px;margin:4px 0 0}[aria-invalid=true]{border-color:#b3261e!important}
+button{width:100%;font:inherit;font-weight:600;padding:13px;border:0;border-radius:8px;background:var(--cor,#A625D6);color:var(--txt,#fff);cursor:pointer}button:disabled{opacity:.6;cursor:default}
+.aceite{font-size:14px;color:#55505f}.pe{margin:16px 0 0;font-size:12.5px;color:#6b6675}.hb{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.fim{text-align:center;padding:24px 0}.fim h1{margin-bottom:10px}.fim p{white-space:pre-line}
+@media(max-width:600px){main{margin:0;border-radius:0;border-left:0;border-right:0;padding:22px 18px;min-height:100vh}body.dentro main{min-height:0}}
+.pl{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:8px;margin-bottom:8px}@media(max-width:480px){.pl{grid-template-columns:1fr 1fr;padding-bottom:10px;border-bottom:1px solid #e3e1e8}.pl>:first-child{grid-column:1/-1}}
+/* cadastro do cliente: seções e campos curtos lado a lado */
+[hidden]{display:none!important}.espera>:not(.ini){display:none!important}.cad main{max-width:720px}.sec{border-top:1px solid #e3e1e8;padding-top:20px;margin:8px 0 14px}.sec h2{font-size:19px;line-height:1.3;margin:0 0 2px}.sec p,.dica{margin:0;color:#55505f;font-size:14px}.dica:not(:empty){margin-top:6px}
+@media(min-width:560px){.cad form{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}.cad form>*{grid-column:1/-1}.cad form>.m{grid-column:auto}}
